@@ -56,6 +56,30 @@ The app uses the saved classifier and TF-IDF vectorizer in `models/`. Only load 
 2. Run `python build_analytics.py` to regenerate `assets/analytics.json`. The dashboard uses this summary for the original dataset charts.
 3. For training, install notebook tools with `python -m pip install jupyter ipykernel`. Open `notebooks/analysis.ipynb`, select the project environment and run the cells in order. The export cells replace the saved model, vectorizer and evaluation files.
 
+## 📸 Application Screenshots
+
+### 🏠 Homepage
+
+![JobShield Homepage](screenshots/homepage.png)
+
+### 🚨 Potentially Fraudulent Job Detection
+
+![Fraud Detection](screenshots/fraud.png)
+
+### ✅ Likely Genuine Job Detection
+
+![Genuine Detection](screenshots/genuine.png)
+
+### 📊 Analytics Dashboard
+
+![Analytics Dashboard](screenshots/analytics.png)
+
+### 📜 Prediction History
+
+![Prediction History](screenshots/history.png)
+
+---
+
 ## Author
 
 **Monisha SL** · B.Tech Artificial Intelligence and Machine Learning, Rajalakshmi Engineering College
