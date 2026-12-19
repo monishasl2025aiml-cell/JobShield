@@ -1,0 +1,48 @@
+{
+  "total": 17880,
+  "fraud": 866,
+  "titles": {
+    "English Teacher Abroad": 406,
+    "Customer Service Associate": 198,
+    "Graduates: English Teacher Abroad (Conversational)": 144,
+    "Customer Service Associate - Part Time": 91,
+    "Software Engineer": 90,
+    "English Teacher Abroad (Conversational)": 83,
+    "Account Manager": 81,
+    "Project Manager": 71,
+    "Web Developer": 69,
+    "Customer Service Representative": 63
+  },
+  "employment": [
+    {
+      "Type": "Contract",
+      "Total": 1524,
+      "Fraud": 44
+    },
+    {
+      "Type": "Full-time",
+      "Total": 11620,
+      "Fraud": 490
+    },
+    {
+      "Type": "Other",
+      "Total": 227,
+      "Fraud": 15
+    },
+    {
+      "Type": "Part-time",
+      "Total": 797,
+      "Fraud": 74
+    },
+    {
+      "Type": "Temporary",
+      "Total": 241,
+      "Fraud": 2
+    },
+    {
+      "Type": "Unspecified",
+      "Total": 3471,
+      "Fraud": 241
+    }
+  ]
+}
