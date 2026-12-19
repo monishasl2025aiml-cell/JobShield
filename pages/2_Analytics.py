@@ -5,6 +5,60 @@ import plotly.express as px
 import streamlit as st
 
 st.set_page_config(page_title="Analytics | JobShield", page_icon="📊", layout="wide")
+st.markdown("""
+<style>
+
+h1 {
+    color: #2DD4BF !important;
+    font-weight: 800 !important;
+}
+
+h2, h3 {
+    color: #F1F5F9 !important;
+}
+
+[data-testid="stMetric"] {
+    background-color: #182235;
+    padding: 22px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-4px);
+    border-color: #14B8A6;
+    box-shadow: 0px 5px 20px rgba(20,184,166,0.15);
+}
+
+[data-testid="stMetricValue"] {
+    color: #2DD4BF !important;
+    font-weight: 700;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #CBD5E1 !important;
+}
+
+[data-testid="stPlotlyChart"] {
+    background-color: #111827;
+    border-radius: 16px;
+    padding: 12px;
+    border: 1px solid #253247;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 20px;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #2DD4BF !important;
+}
+
+</style>
+""", unsafe_allow_html=True)
 root = Path(__file__).resolve().parents[1]
 assets = root / "assets"
 teal, red = "#2DD4BF", "#FF7878"
