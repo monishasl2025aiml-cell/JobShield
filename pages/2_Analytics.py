@@ -44,15 +44,59 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Load dataset
-@st.cache_data
 def load_data():
 
-    df = pd.read_csv(
+    dataset_path = (
         BASE_DIR / "dataset" / "fake_job_postings.csv"
     )
 
-    return df
+    if dataset_path.exists():
+        return pd.read_csv(dataset_path)
 
+    st.title("📊 Analytics Dashboard")
+
+    st.info(
+        "Upload the original Kaggle dataset "
+        "to explore interactive analytics."
+    )
+
+    st.link_button(
+        "Download Dataset from Kaggle",
+        "https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction"
+    )
+
+    uploaded_file = st.file_uploader(
+        "Upload fake_job_postings.csv",
+        type=["csv"]
+    )
+
+    if uploaded_file is None:
+        st.stop()
+
+    try:
+        df = pd.read_csv(uploaded_file)
+
+    except (ValueError, UnicodeDecodeError):
+        st.error("Unable to read the CSV file.")
+        st.stop()
+
+    required_columns = {
+        "title",
+        "location",
+        "department",
+        "employment_type",
+        "fraudulent"
+    }
+
+    if not required_columns.issubset(df.columns):
+        st.error("Please upload the correct JobShield dataset.")
+        st.stop()
+
+    if df.empty or not df["fraudulent"].isin([0, 1]).all():
+        st.error("The dataset contains invalid records.")
+        st.stop()
+
+    return df
 
 @st.cache_data
 def load_results():
